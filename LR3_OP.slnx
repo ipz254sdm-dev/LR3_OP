@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LR3_OP/LR3_OP.vcxproj" Id="55ba16cf-f8b1-4f3b-8694-0c50e13d8919" />
+  <Project Path="LR3_OP_Task_/LR3_OP_Task_.vcxproj" Id="2f5e3615-4334-4108-9242-a79fda2f962f" />
+  <Project Path="LR3_OP_Task_3/LR3_OP_Task_3.vcxproj" Id="c152a08d-102e-423c-9e13-ff6b62e5b691" />
+</Solution>
